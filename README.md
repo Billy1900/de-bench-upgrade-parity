@@ -2,7 +2,7 @@
 
 This branch contains the single sanitized experiment archive using Git LFS.
 
-- Adapter PR: https://github.com/harbor-framework/adapters/pull/135
+- Adapter PR: https://github.com/harbor-index/adapters/pull/82
 - Dataset registration PR: https://github.com/harbor-framework/harbor-datasets/pull/348
 - Official experiment discussion: https://huggingface.co/datasets/harborframework/parity-experiments/discussions/347
 
